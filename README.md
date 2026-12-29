@@ -1,16 +1,17 @@
-## Hi there 👋
+---
 
-<!--
-**krezlafps74/krezlafps74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### :wave: Kyle Aksoy
 
-Here are some ideas to get you started:
+**Open-Source Maintainer** · **Osaka, Japan**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Working on a local-first todo app
+- Learning Kubernetes
+- Writing Ruby, TypeScript, SQL
+- Interested in API design, developer tools, testing
+- Fun fact: cycling
+
+---
+
+> Simple beats clever.
+
+---
